@@ -38,7 +38,7 @@ import kama.daemon.common.db.DatabaseManager;
 import kama.daemon.common.util.DaemonSettings;
 import kama.daemon.common.util.DaemonUtils;
 
-public class EvaluateWintem {
+public class EvaluateWintemAcc {
 
 	// 기본값은 상세 로그 OFF이다. -Dwintem.eval.detailLog=true로 켤 수 있다.
 	private boolean evalDetailLogEnabled = Boolean.getBoolean("wintem.eval.detailLog");
@@ -1152,7 +1152,7 @@ public class EvaluateWintem {
 
 	public static void main(String[] args) {
 
-		EvaluateWintem eval = new EvaluateWintem();
+		EvaluateWintemAcc eval = new EvaluateWintemAcc();
 		eval.process();
 
 	}

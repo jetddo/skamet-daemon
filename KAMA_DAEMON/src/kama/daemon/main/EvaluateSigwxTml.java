@@ -34,7 +34,7 @@ import kama.daemon.common.util.DaemonUtils;
  * @author jetddo
  * Created on 2017-01-03
  */
-public class EvaluateSigwx {
+public class EvaluateSigwxTml {
 
     private SimpleDateFormat logDateFormat =
             new SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS");
@@ -415,7 +415,7 @@ public class EvaluateSigwx {
      */
     public static void main(String[] args) {
 
-        EvaluateSigwx program = new EvaluateSigwx();
+        EvaluateSigwxTml program = new EvaluateSigwxTml();
 
         try {
             if (!program.initialize()) {

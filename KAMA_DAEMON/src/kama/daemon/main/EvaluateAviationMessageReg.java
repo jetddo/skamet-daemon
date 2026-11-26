@@ -28,7 +28,7 @@ import kr.go.aviation.message.MissingItem;
  * @author jetddo
  * Created on 2017-01-03
  */
-public class EvaluateAviationMessage {
+public class EvaluateAviationMessageReg {
 
     private SimpleDateFormat logDateFormat = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS");
 
@@ -71,7 +71,7 @@ public class EvaluateAviationMessage {
             "ORDER BY TM ASC                             ";
 
     private final String insertEvaluationResultQuery =
-            "MERGE INTO EVAL_AVI_MSG_REGULAR_RESULT A " +
+            "MERGE INTO AAMI.EVAL_AVI_MSG_REGULAR_RESULT A " +
             "USING ( " +
             "    SELECT TO_DATE(?, 'YYYYMMDDHH24MI') AS TM, " +
             "           ? AS AVIATION_MSG_TYPE, " +
@@ -478,7 +478,7 @@ public class EvaluateAviationMessage {
 
     public static void main(String[] args) {
     	
-        EvaluateAviationMessage program = new EvaluateAviationMessage();
+        EvaluateAviationMessageReg program = new EvaluateAviationMessageReg();
         
         try {
             if (!program.initialize()) {
